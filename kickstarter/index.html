@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>APOC · Hope Falls in 3D</title>
+<meta name="description" content="Explore Hope Falls, the town of the APOC board game, in 3D.">
+<meta property="og:title" content="APOC · Hope Falls in 3D">
+<meta property="og:description" content="Explore the town of the APOC board game before the world ends.">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon-64.png">
+<link rel="stylesheet" href="viewer.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-label="3D model of the town of Hope Falls"></canvas>
+<div id="pins"></div>
+
+<header id="head">
+  <img src="../assets/icons/icon-192.png" alt="APOC" width="44" height="44">
+  <div><h1 id="title">Hope Falls</h1><p id="subtitle"></p></div>
+</header>
+
+<div id="loading">
+  <div class="box">
+    <img src="../assets/icons/icon-192.png" alt="" width="72" height="72">
+    <div class="bar"><i id="barFill"></i></div>
+    <p id="loadMsg">Loading the town…</p>
+  </div>
+</div>
+
+<section id="card" hidden>
+  <button id="cardClose" aria-label="Close">×</button>
+  <p id="cardStep" class="step"></p>
+  <h2 id="cardTitle"></h2>
+  <p id="cardText"></p>
+</section>
+
+<nav id="bar">
+  <button id="tourBtn" class="primary" title="Guided tour">▶ Tour</button>
+  <button id="prevBtn" title="Previous stop" hidden>‹</button>
+  <button id="nextBtn" title="Next stop" hidden>›</button>
+  <button id="homeBtn" title="Reset view">⌂</button>
+  <button id="labelsBtn" title="Show or hide labels" class="on">Labels</button>
+  <button id="fsBtn" title="Full screen">⛶</button>
+</nav>
+
+<aside id="edit" hidden>
+  <b>Edit mode</b>
+  <pre id="camOut"></pre>
+  <button id="copyShot">Copy this view as a tour stop</button>
+  <p class="hint">Click the model to get a hotspot position.</p>
+  <pre id="pickOut"></pre>
+  <button id="copyPick" disabled>Copy hotspot position</button>
+  <hr>
+  <label>Record size <select id="recSize"><option value="">Window</option><option value="1920x1080" selected>1920 × 1080</option><option value="1080x1080">1080 × 1080</option><option value="1080x1920">1080 × 1920</option></select></label>
+  <button id="recTour">● Record the tour as video</button>
+  <button id="still">Save a still (2× size)</button>
+  <p id="editMsg" class="hint"></p>
+</aside>
+
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

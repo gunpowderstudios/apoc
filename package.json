@@ -1,1 +1,17 @@
-{ "name": "apoc-test-game", "private": true, "type": "module", "version": "0.1.0" }
+{
+  "name": "apoc-test-game",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "town:compress": "node tools/compress-town.mjs",
+    "town:placeholder": "node tools/make-placeholder-town.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "draco3dgltf": "^1.5.9",
+    "sharp": "^0.35.6"
+  }
+}

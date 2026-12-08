@@ -1,0 +1,50 @@
+{
+  "_help": "Settings for the Kickstarter 3D town viewer. See kickstarter/README.md. Hotspot keys match nulls named HS_<key> in the GLB; tour stops name cameras CAM_... in the GLB, or give position + target numbers (copy them from the viewer with ?edit).",
+
+  "title": "Welcome to Hope Falls",
+  "subtitle": "The town on the edge of collapse. Drag to look around, tap a marker to explore.",
+
+  "model": "models/town.glb",
+  "fallbackModel": "models/placeholder-town.glb",
+
+  "look": {
+    "background": "#0e0f12",
+    "fog": true,
+    "exposure": 1.0,
+    "environment": 0.6,
+    "sun": 2.6,
+    "sunDirection": [-0.55, 1, 0.45],
+    "shadows": true,
+    "idleRotateSeconds": 8
+  },
+
+  "hotspots": {
+    "park":          { "title": "Central Park",     "text": "Everyone starts here, with a backpack, 2 DoomCoin and 4 food. Six exits, one race." },
+    "church":        { "title": "Church",           "text": "Coin piles up on the collection plate. First prepper through the door takes it all." },
+    "hospital":      { "title": "Hospital",         "text": "Patches you up when you hit zero health. As DEFCON rises, the doors close for good." },
+    "police":        { "title": "Police Station",   "text": "Get busted stealing and this is where your turn ends." },
+    "casino":        { "title": "Casino",           "text": "Throw up to five times and cash out before you bust. Part of every big win goes to the church plate." },
+    "bar":           { "title": "Bar",              "text": "Hire a thug for 2 coin and a meal. Keep paying, or keep them busy." },
+    "gunshop":       { "title": "Gun Shop",         "text": "Spend your DoomCoin on firepower before the shelves are stripped." },
+    "hardwarestore": { "title": "Hardware Store",   "text": "Tools, chemicals, tech and the most precious thing in town: duct tape." },
+    "prison":        { "title": "Prison",           "text": "Swap resources with the inmates, or sell them for a coin." },
+    "bigstorage":    { "title": "Big Storage",      "text": "A little of everything, if you get there first." },
+    "deptstore":     { "title": "Department Store", "text": "Hardware, tech and know-how. Once panic sets in, it's fair game for looters." },
+    "salvage":       { "title": "Salvage Yard",     "text": "Sell what you scavenged, or dig for hardware and tech." },
+    "dumpsterNE":    { "title": "Dumpster",         "text": "Dive in and roll for a find. Nobody said survival was pretty." },
+    "powerplant":    { "title": "Power Plant",      "text": "Keeps the lights on in Hope Falls. For now." }
+  },
+
+  "tour": [
+    { "camera": "CAM_01_overview", "title": "Hope Falls",      "text": "A quiet town with one problem: the world is about to end.", "hold": 4 },
+    { "camera": "CAM_02_park",     "title": "Central Park",    "text": "Every prepper starts here. Grab what you can and run." },
+    { "camera": "CAM_03_hospital", "title": "Hospital",        "text": "Your safety net, until DEFCON closes it." },
+    { "camera": "CAM_04_police",   "title": "Police Station",  "text": "Steal while the town is at peace, but don't get caught." },
+    { "camera": "CAM_05_casino",   "title": "Casino",          "text": "Push your luck for DoomCoin." },
+    { "camera": "CAM_06_prison",   "title": "Prison",          "text": "Trade with the inmates." },
+    { "camera": "CAM_07_church",   "title": "Church",          "text": "Coin collects on the plate. First one there takes it." },
+    { "camera": "CAM_01_overview", "title": "Are you ready?",  "text": "APOC is coming to Kickstarter on 1 March 2027.", "hold": 5 }
+  ],
+  "tourFlySeconds": 3.5,
+  "tourHoldSeconds": 3.5
+}
